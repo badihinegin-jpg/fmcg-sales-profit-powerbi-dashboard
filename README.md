@@ -2,7 +2,7 @@
 Where fast-moving goods meet fast insights: a visual Power BI deep dive into revenue drivers, profit margins, and regional performance.
 # FMCG Sales & Profit Dashboard (Power BI)
 
-![Dashboard Preview](your-screenshot-filename.png)
+[View Full Dashboard (PDF)](FMCG_Sales_Profit_Dashboard.pbix.pdf)
 
 ## Project Overview
 An interactive Power BI dashboard analyzing FMCG sales, profitability, and regional performance across multiple product categories and years.
